@@ -1,1 +1,2 @@
+/* Code protégé — © 2026 Arnaud Debaecker. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces restent soumises à leurs licences respectives. */
 var e=Object.create(null);export{e as t};

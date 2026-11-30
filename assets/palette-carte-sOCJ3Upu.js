@@ -1,1 +1,2 @@
+/* Code protégé — © 2026 Arnaud Debaecker. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces restent soumises à leurs licences respectives. */
 import{t as e}from"./palette-carte-3-JGJDag.js";export{e as PALETTE_CARTE};

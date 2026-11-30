@@ -1,1 +1,2 @@
+/* Code protégé — © 2026 Arnaud Debaecker. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces restent soumises à leurs licences respectives. */
 import{c as e,r as t,s as n}from"./appareils-BVvLPPHj.js";export{t as PALETTE_APPAREILS,n as determinerCouleurAppareil,e as determinerCouleurCarteAppareil};

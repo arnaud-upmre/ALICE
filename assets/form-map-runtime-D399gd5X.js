@@ -1,1 +1,2 @@
+/* Code protégé — © 2026 Arnaud Debaecker. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces restent soumises à leurs licences respectives. */
 import{i as e}from"./maplibre-BNf9TRJ1.js";import"./maplibre-runtime-CMaPxaMj.js";export{e as maplibregl};

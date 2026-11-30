@@ -1,1 +1,2 @@
-import"./modulepreload-polyfill-Dezn_h7o.js";import{t as e}from"./options-DuShF8o3.js";/* empty css              */e();
+/* Code protégé — © 2026 Arnaud Debaecker. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces restent soumises à leurs licences respectives. */
+import"./modulepreload-polyfill-Dezn_h7o.js";import{t as e}from"./options-DuShF8o3.js";e();

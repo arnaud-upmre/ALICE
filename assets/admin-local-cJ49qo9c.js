@@ -1,1 +1,2 @@
+/* Code protégé — © 2026 Arnaud Debaecker. Toute reproduction ou modification sans autorisation est interdite. Les ressources tierces restent soumises à leurs licences respectives. */
 async function e(){}document.readyState===`loading`?document.addEventListener(`DOMContentLoaded`,()=>{e()},{once:!0}):e();

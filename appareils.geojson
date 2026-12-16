@@ -18935,6 +18935,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.090051,
+          50.615235
+        ]
+      },
+      "properties": {
+        "nom": "Justice",
+        "type": "SSP",
+        "SAT": "",
+        "acces": "",
+        "acces_id": "AC-W1N5FF0N",
+        "appareil": "5071",
+        "description": "",
+        "hors_patrimoine": true,
+        "poste_id": "PO-DT90D2FT",
+        "id": "AP-JES8K4G9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.081846,
           50.611265
         ]

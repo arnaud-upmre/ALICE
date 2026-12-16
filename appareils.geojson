@@ -18943,7 +18943,7 @@
         "nom": "Justice",
         "type": "SSP",
         "SAT": "",
-        "acces": "sectionneur",
+        "acces": "sectionneur 5071",
         "acces_id": "AC-60EKHKNR",
         "appareil": "5071",
         "description": "",

@@ -4040,7 +4040,7 @@
         "nom": "Justice",
         "type": "SSP",
         "SAT": "",
-        "acces": "sectionneur",
+        "acces": "sectionneur 5071",
         "hors_patrimoine": false,
         "code": false,
         "postes_ids": [
